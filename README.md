@@ -15,7 +15,7 @@ QuickNeg affects the live preview only: photos and their metadata are saved as r
 
 ## Getting started
 
-1. Download a Windows x64 package from [Releases](https://github.com/mastras23/Captor-release/releases), extract the whole folder and run the application. The package requires the .NET 11 Desktop Runtime x64.
+1. Download a Windows x64 package from [Releases](https://github.com/mastras23/Captor-release/releases), extract the whole folder and run the application. The package requires the [.NET 11 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/11.0) (choose the Windows x64 installer under .NET Desktop Runtime).
 2. Open connection settings, choose your camera brand and connection type, and connect the camera. Select a folder for received photos.
 3. Choose **Neg B&W** or **Neg colour** for a live positive preview, check the histogram, and capture your frame from the camera or the application.
 
